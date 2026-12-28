@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RuivoPC — Vendas, Compras &amp; Serviços</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f8efdb;color:#241503;line-height:1.55}
+  header{position:sticky;top:0;background:rgba(255,246,218,.97);border-bottom:3px solid #e8c877;padding:.7rem 1rem;display:flex;align-items:center;gap:.8rem;z-index:10}
+  header img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+  header .nome{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:#8a6420}
+  header nav{margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap}
+  header nav a{color:#8a6420;text-decoration:none;font-size:.95rem;font-weight:600}
+  header nav a:hover{color:#241503;text-decoration:underline}
+  .hero{padding:2.4rem 1rem 1.6rem;text-align:center;max-width:900px;margin:0 auto}
+  .hero h1{font-size:2rem;line-height:1.2}
+  .hero h1 .dourado{color:#b98d35}
+  .hero .lema{margin-top:.7rem;font-size:1.15rem;color:#8a6420;font-weight:600}
+  .hero img.capa{margin-top:1.4rem;width:100%;max-height:420px;object-fit:cover;border-radius:14px;border:1px solid #d9c69c}
+  .confianca{margin:1.2rem auto 0;max-width:900px;display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+  .confianca span{background:#fff6da;border:1px solid #d9c69c;border-radius:999px;padding:.35rem .9rem;font-size:.9rem;font-weight:600;color:#7c5a1e}
+  .botoes{margin-top:1.3rem;display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.75rem 1.2rem;border-radius:10px;text-decoration:none;font-weight:700}
+  .btn-zap{background:#22b358;color:#fff}
+  .btn-tel{background:#8a6420;color:#fff6da}
+  main{max-width:1000px;margin:0 auto;padding:0 1rem 2rem}
+  section{margin-top:2.2rem;padding:1.4rem;border-radius:16px}
+  section.clara{background:#fff6da;border:1px solid #e9dcbc}
+  section.creme{background:#f5ead2;border:1px solid #d9c69c}
+  section.verde{background:#f2f5e6;border:1px solid #b9cc8d}
+  h2{font-size:1.45rem;margin-bottom:.5rem;color:#7c5a1e}
+  h2::after{content:"";display:block;width:52px;height:4px;background:#e8c877;border-radius:2px;margin-top:.35rem}
+  .sub{color:#5f5a44;max-width:65ch}
+  .grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1rem}
+  .cartao{background:#fffdf4;border:1px solid #d9c69c;border-radius:14px;overflow:hidden}
+  .cartao img{width:100%;height:180px;object-fit:cover;display:block}
+  .cartao .txt{padding:1rem}
+  .cartao h3{font-size:1.1rem;margin-bottom:.35rem;color:#8a6420}
+  .cartao p{color:#5f5a44;font-size:.97rem}
+  ul.servicos{margin:1rem 0 0 1.2rem;color:#241503}
+  ul.servicos li{margin:.3rem 0}
+  .passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+  .passo{background:#fffdf4;border:1px solid #d9c69c;border-radius:14px;padding:1rem}
+  .passo .num{display:inline-block;background:#e8c877;color:#241503;font-weight:800;border-radius:50%;width:30px;height:30px;line-height:30px;text-align:center;margin-bottom:.5rem}
+  .passo h3{font-size:1.05rem;color:#8a6420;margin-bottom:.3rem}
+  .passo p{color:#5f5a44;font-size:.95rem}
+  .faq{margin-top:.8rem}
+  .faq details{background:#fffdf4;border:1px solid #d9c69c;border-radius:12px;padding:.8rem 1rem;margin-top:.6rem}
+  .faq summary{font-weight:700;color:#7c5a1e;cursor:pointer}
+  .faq p{color:#5f5a44;margin-top:.4rem}
+  .familia a{color:#8a6420;font-weight:600}
+  .contactos a{color:#8a6420;font-weight:600}
+  footer{border-top:3px solid #e8c877;padding:1.4rem 1rem;text-align:center;color:#f8efdb;background:#1a1107}
+  .aviso{background:#1a1107;border-bottom:3px solid #e8c877;color:#f8efdb;padding:.8rem 1rem;font-size:1rem;text-align:center;font-weight:700;letter-spacing:.06em}
+  .aviso small{display:block;font-weight:400;letter-spacing:0;color:#d9c69c;margin-top:.2rem}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.jpg" alt="Logótipo RuivoPC">
+  <span class="nome">RuivoPC</span>
+  <nav>
+    <a href="#vendas">Vendas</a>
+    <a href="#compras">Compras</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#familia">A família</a>
+    <a href="#contactos">Contactos</a>
+  </nav>
+</header>
+
+<div class="aviso">PÁGINA EM CONSTRUÇÃO<small>Em breve, a casa completa das Vendas, Compras &amp; Serviços. Entretanto, fale connosco — estamos a trabalhar.</small></div>
+
+<div class="hero">
+  <h1>RuivoPC — <span class="dourado">Vendas, Compras &amp; Serviços</span></h1>
+  <p class="lema">Negócios online. Caso precise, atendemos presencialmente.</p>
+  <img class="capa" src="img/loja.jpg" alt="Interior da loja RuivoPC">
+  <div class="confianca">
+    <span>Informática desde 1996</span>
+    <span>Oficina própria</span>
+    <span>Agente autorizado</span>
+    <span>Equipamento verificado</span>
+  </div>
+  <div class="botoes">
+    <a class="btn btn-zap" href="https://wa.me/351925109082">Falar no WhatsApp</a>
+    <a class="btn btn-tel" href="tel:+351925109082">925 109 082</a>
+  </div>
+</div>
+
+<main>
+  <section id="vendas" class="clara">
+    <h2>Vendas</h2>
+    <p class="sub">PCs, portáteis e eletrónica, novos e recondicionados. Todo o equipamento é verificado e preparado antes de sair — e o stock renova-se com frequência: pergunte no WhatsApp o que há hoje.</p>
+    <div class="grelha">
+      <div class="cartao">
+        <img src="img/stock.jpg" alt="Portáteis alinhados em stock">
+        <div class="txt"><h3>Portáteis</h3><p>Para trabalho, estudo e casa. Várias gamas, prontos a usar.</p></div>
+      </div>
+      <div class="cartao">
+        <img src="img/prateleiras.jpg" alt="Prateleiras da loja com computadores">
+        <div class="txt"><h3>PCs e desktops</h3><p>Torres para escritório, casa e jogos — novas, recondicionadas ou montadas à medida.</p></div>
+      </div>
+      <div class="cartao">
+        <img src="img/loja.jpg" alt="Prateleiras da loja com material">
+        <div class="txt"><h3>Eletrónica e peças</h3><p>Discos, memórias, tampas, spares e acessórios para o seu equipamento.</p></div>
+      </div>
+    </div>
+    <div class="botoes" style="justify-content:flex-start">
+      <a class="btn btn-tel" href="baterias.html">Ver baterias para portáteis HP</a>
+      <a class="btn btn-zap" href="https://wa.me/351925109082">Perguntar pelo stock atual</a>
+    </div>
+  </section>
+
+  <section id="compras" class="creme">
+    <h2>Compras</h2>
+    <p class="sub">Compramos o seu equipamento usado. O processo é simples e sem compromisso:</p>
+    <div class="passos">
+      <div class="passo"><span class="num">1</span><h3>Fale connosco</h3><p>Diga o que tem — modelo, estado e, se puder, uma fotografia. WhatsApp ou email chegam.</p></div>
+      <div class="passo"><span class="num">2</span><h3>Avaliamos</h3><p>Vemos o equipamento e fazemos uma proposta justa, sem compromisso da sua parte.</p></div>
+      <div class="passo"><span class="num">3</span><h3>Fechamos negócio</h3><p>Compramos o seu usado — ou ele pode valer como parte do pagamento de outro equipamento.</p></div>
+    </div>
+    <div class="botoes" style="justify-content:flex-start">
+      <a class="btn btn-zap" href="https://wa.me/351925109082">Pedir avaliação no WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="servicos" class="clara">
+    <h2>Serviços</h2>
+    <p class="sub">A prestação de serviços é o coração da oficina. Diagnóstico sério, reparação ao nível do componente e peças certas para cada máquina.</p>
+    <ul class="servicos">
+      <li>Reparações de PCs e portáteis</li>
+      <li>Substituição de peças: discos, memórias, ecrãs, tampas e spares</li>
+      <li>Montagens e atualizações</li>
+      <li>Agente autorizado de vários operadores e serviços — EDP, MEO, NOS, Vodafone e outros</li>
+    </ul>
+    <div class="grelha">
+      <div class="cartao">
+        <img src="img/bancada.jpg" alt="Bancada de reparação">
+        <div class="txt"><h3>Bancada de reparação</h3><p>Diagnóstico e reparação feitos cá dentro, com o cuidado de quem trabalha nisto desde 1996.</p></div>
+      </div>
+      <div class="cartao">
+        <img src="img/interior.jpg" alt="Interior de um computador em reparação">
+        <div class="txt"><h3>Por dentro da máquina</h3><p>Limpeza, montagem e resolução de avarias ao nível do componente.</p></div>
+      </div>
+      <div class="cartao">
+        <img src="img/parceiros.jpg" alt="Cartaz de agente autorizado">
+        <div class="txt"><h3>Agente autorizado</h3><p>Tratamos de contratos e serviços dos principais operadores, sem filas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="verde">
+    <h2>Sobre a RuivoPC</h2>
+    <p class="sub">A RuivoPC trabalha em informática desde 1996. Vendemos, compramos, trocamos e reparamos — com oficina própria e o atendimento de quem conhece cada máquina que vende. Estamos também presentes em eventos e feiras da região, e fazemos parte do Grupo RuivoPC, com a TroKilandia e o Preciso Já.</p>
+    <div class="grelha">
+      <div class="cartao">
+        <img src="img/postos.jpg" alt="Postos de trabalho da loja">
+        <div class="txt"><h3>A loja por dentro</h3><p>Equipamento preparado e testado nos nossos postos de trabalho antes de ser entregue.</p></div>
+      </div>
+      <div class="cartao">
+        <img src="img/eventos.jpg" alt="Stand da RuivoPC num evento">
+        <div class="txt"><h3>Onde nos encontra</h3><p>Online, todos os dias — e presencialmente quando precisar, ou nos eventos onde marcamos presença.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="perguntas" class="clara">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como compro um equipamento?</summary><p>Fale connosco no WhatsApp ou por email, diga o que procura e tratamos de tudo consigo. Os negócios fazem-se online; caso precise, atendemos presencialmente.</p></details>
+      <details><summary>Compram mesmo o meu equipamento usado?</summary><p>Sim. Diga-nos o que tem e em que estado está, avaliamos e fazemos uma proposta sem compromisso. O seu usado também pode valer na troca por outro equipamento.</p></details>
+      <details><summary>Reparam equipamentos que não foram comprados aqui?</summary><p>Sim. A nossa bancada repara PCs e portáteis de qualquer origem — traga a máquina ou fale connosco primeiro para o diagnóstico.</p></details>
+      <details><summary>Tratam de contratos de energia e telecomunicações?</summary><p>Sim, somos agente autorizado de vários operadores e serviços — EDP, MEO, NOS, Vodafone e outros.</p></details>
+    </div>
+  </section>
+
+  <section id="familia" class="familia verde">
+    <h2>A família</h2>
+    <p class="sub">A RuivoPC faz parte do <a href="https://facebook.com/61598105043934">Grupo Ruivo PCNegocios</a> — não é só compra-vendas: é serviços, trocas e outros. Cada área tem a sua casa:</p>
+    <ul class="servicos">
+      <li><strong>Vendas, Compras &amp; Serviços</strong> — RuivoPC · ruivopc.pt (em construção)</li>
+      <li><strong>Trocas</strong> — <a href="https://trokilandia.pt">TroKilandia</a> · trokilandia.pt</li>
+      <li><strong>Outras Prestações de Serviços</strong> — <a href="https://precisoja.pt">Preciso Já</a> · precisoja.pt</li>
+    </ul>
+    <div class="grelha">
+      <div class="cartao">
+        <img src="img/trokilandia.jpg" alt="Logótipo da TroKilandia">
+        <div class="txt"><h3>TroKilandia</h3><p>A casa das trocas: o seu usado pode valer na troca por outro.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactos" class="contactos creme">
+    <h2>Contactos</h2>
+    <p class="sub">Telefone/WhatsApp: <a href="tel:+351925109082">925 109 082</a><br>
+    Email: <a href="mailto:geralruivopc@outlook.pt">geralruivopc@outlook.pt</a></p>
+  </section>
+</main>
+
+<footer>
+  Grupo RuivoPC — não é só compra-vendas: é serviços, trocas e outros.
+</footer>
+</body>
+</html>
