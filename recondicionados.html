@@ -101,7 +101,7 @@
 <script>
 function filtrar(){var q=document.getElementById('q').value.toLowerCase().trim();var n=0;
 document.querySelectorAll('.card').forEach(function(c){var ok=!q||c.dataset.nome.includes(q);c.style.display=ok?'':'none';if(ok)n++;});
-document.getElementById('conta').textContent=n+' baterias encontradas';
+document.getElementById('conta').textContent=n+' portáteis encontrados';
 document.getElementById('vazio').style.display=n?'none':'block';}
 </script>
 </body>
